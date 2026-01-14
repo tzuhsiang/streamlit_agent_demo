@@ -17,8 +17,8 @@
 
 ```mermaid
 graph LR
-    User[使用者] -->|操作介面| Streamlit[Streamlit App\n(MCP Client)]
-    Streamlit <-->|Stdio 通訊| MCPServer[Yahoo Tool Server\n(MCP Server)]
+    User[使用者] -->|操作介面| Streamlit["Streamlit App\n(MCP Client)"]
+    Streamlit <-->|Stdio 通訊| MCPServer["Yahoo Tool Server\n(MCP Server)"]
     MCPServer <-->|API 請求| YFinance[Yahoo Finance API]
     
     subgraph "Frontend Layer"
